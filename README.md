@@ -13,10 +13,6 @@ The system was developed and evaluated on the Hurricane Harvey satellite
 dataset — 23,000 NOAA aerial images captured over Greater Houston, Texas
 after Hurricane Harvey (August 2017).
 
-> **Research motivation:** Manual inspection of post-disaster aerial imagery
-> is slow, labour-intensive, and impractical at scale. A model that processes
-> 23,000 images in ~40 minutes instead of days enables emergency response
-> teams to prioritise resource allocation faster and more accurately.
 
 ---
 
@@ -192,7 +188,9 @@ Training infrastructure provided by Google Colab.
 ## Author
 
 **Khushi Hirawat**
+
 Department of Information Technology
-Indira Gandhi Delhi Technical University for Women, Delhi, India
+Indira Gandhi Delhi Technical University for Women
+Delhi, India
 
 ---
