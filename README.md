@@ -1,3 +1,6 @@
+# Post-Hurricane Building Damage Assessment
+## EfficientNetB0 + CBAM Transfer Learning with Grad-CAM & Score-CAM Explainability
+
 ## Overview
 
 This project presents a deep learning pipeline for **automated post-hurricane
