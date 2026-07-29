@@ -83,12 +83,6 @@ literature on this specific dataset does not include:
 **Hurricane Harvey Satellite Imagery** — compiled by Cao and Choe (2018)
 from NOAA aerial photography.
 
-| Split              | Damage | No Damage | Purpose                          |
-| train_another      | 5,000  | 5,000     | Training                         |
-| validation_another | 1,000  | 1,000     | Validation                       |
-| test               | 1,000  | 1,000     | Balanced evaluation              |
-| test_another       | 8,000  | 1,000     | Imbalanced deployment simulation |
-
 Download via KaggleHub:
 ```python
 import kagglehub
