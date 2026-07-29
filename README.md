@@ -17,13 +17,12 @@ after Hurricane Harvey (August 2017).
 ---
 
 ## Key Results
+<img width="447" height="321" alt="Screenshot 2026-07-29 135108" src="https://github.com/user-attachments/assets/af77be11-8093-4bfe-a577-6f0f9b8dc106" />
 
-| Metric           | Balanced Test | Imbalanced Test (8:1) | Drop     |
-| Accuracy         | 93.95%        | 93.49%                | −0.46 pp |
-| AUC-ROC          | 0.9872        | 0.9837                | −0.0035  |
-| F1-Score         | 0.9399        | 0.7592                | −0.1807  |
-| Damage Recall    | 93%           | 94%                   | —        |
-| Damage Precision | 95%           | 99%                   | —        |  
+------------------------------------------------------------------------------------------------------
+
+<img width="497" height="406" alt="Screenshot 2026-07-29 135100" src="https://github.com/user-attachments/assets/ac26a011-072a-4bb0-9eb9-b51a4f54c9f2" />
+
 
 **Computational profile:**
 - Total parameters: 4,808,838
@@ -34,25 +33,29 @@ after Hurricane Harvey (August 2017).
 ---
 
 ## Architecture
+<img width="582" height="391" alt="Screenshot 2026-07-26 104339" src="https://github.com/user-attachments/assets/d7c8bc09-cdc7-4872-9f23-b9b94d119304" />
 Input Satellite Image (128×128×3, raw pixels [0–255])
-↓
+
 EfficientNetB0 Backbone (ImageNet pretrained)
+
 Phase 1: all 237 layers frozen — head only trained
+
 Phase 2: top 50 layers unfrozen — fine-tuned at 1e-5
-↓
+
 CBAM Attention Module
+
 Channel Attention: which of 1280 feature channels matter?
+
 Spatial Attention: which of 4×4 spatial locations matter?
-↓
-Global Average Pooling → (1280-d vector)
-BatchNormalization
-Dense(256, GELU) → Dropout(0.4) → Dense(64, GELU)
-↓
-Dense(1, Sigmoid) → Damage Probability [0, 1]
-↓
+
+
 Explainability
+
 Grad-CAM (gradient-based spatial heatmap)
+
 Score-CAM (gradient-free spatial heatmap)
+
+
 
 ---
 
