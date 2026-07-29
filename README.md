@@ -34,6 +34,8 @@ after Hurricane Harvey (August 2017).
 
 ## Architecture
 <img width="582" height="391" alt="Screenshot 2026-07-26 104339" src="https://github.com/user-attachments/assets/d7c8bc09-cdc7-4872-9f23-b9b94d119304" />
+
+
 Input Satellite Image (128×128×3, raw pixels [0–255])
 
 EfficientNetB0 Backbone (ImageNet pretrained)
