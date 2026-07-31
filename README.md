@@ -148,9 +148,9 @@ Following the panel-suggested architecture:
 
 Three automatic training helpers used throughout:
 
-| Callback          | Monitors | Action                                   |
-| ModelCheckpoint   | val_auc  | Saves model when AUC improves            |
-| EarlyStopping     | val_auc  | Stops if no improvement for 5 epochs     |
+| Callback          | Monitors | Action                                   |<br>
+| ModelCheckpoint   | val_auc  | Saves model when AUC improves            |<br>
+| EarlyStopping     | val_auc  | Stops if no improvement for 5 epochs     |<br>
 | ReduceLROnPlateau | val_loss | Halves LR if no improvement for 3 epochs |
 
 ---
@@ -179,7 +179,7 @@ small 4×4 feature maps because it does not depend on gradient computation.
 ## Acknowledgements
 
 Dataset collected by the National Oceanic and Atmospheric Administration
-(NOAA) and compiled by Cao and Choe (2018). 
+(NOAA) and compiled by Cao and Choe (2018). <br>
 Training infrastructure provided by Google Colab.
 
 ---
@@ -188,8 +188,8 @@ Training infrastructure provided by Google Colab.
 
 **Khushi Hirawat**
 
-Department of Information Technology
-Indira Gandhi Delhi Technical University for Women
+Department of Information Technology<br>
+Indira Gandhi Delhi Technical University for Women<br>
 Delhi, India
 
 ---
